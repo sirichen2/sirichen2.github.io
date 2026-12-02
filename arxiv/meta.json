@@ -1,15 +1,10 @@
 {
-  "status": "stale",
-  "generated_at_utc": "2026-12-02 11:45",
-  "generated_at_local": "2026-12-02 19:45",
-  "paper_count": 89,
-  "featured_count": 55,
-  "errors": [
-    "cs.CL: HTTP Error 403: Forbidden",
-    "cs.AI: HTTP Error 403: Forbidden",
-    "cs.LG: HTTP Error 403: Forbidden",
-    "cs.RO: HTTP Error 403: Forbidden"
-  ],
+  "status": "fresh",
+  "generated_at_utc": "2026-12-02 22:44",
+  "generated_at_local": "2026-12-03 06:44",
+  "paper_count": 85,
+  "featured_count": 61,
+  "errors": [],
   "sources": [
     {
       "category": "cs.CL",
