@@ -24,8 +24,8 @@
   "authors": [],
   "meta": {
     "status": "fresh",
-    "generated_at_utc": "2026-12-10 15:23",
-    "generated_at_local": "2026-12-10 23:23",
+    "generated_at_utc": "2026-12-11 00:14",
+    "generated_at_local": "2026-12-11 08:14",
     "paper_count": 85,
     "featured_count": 57,
     "errors": [],
@@ -2266,7 +2266,7 @@
     },
     {
       "id": "2612.15190v1",
-      "title": "Pac{ì}MT: Advancing Machine Translation for Underserved Eastern Lombard",
+      "title": "PacìMT: Advancing Machine Translation for Underserved Eastern Lombard",
       "summary": "Eastern Lombard has almost no parallel data and no translation system of its own, and current LLMs do not write it reliably. We build Pac{ì}MT, the first Italian-to-Eastern Lombard machine translation models, from few, readily available data from dictionaries, sayings, a Gospel translation, and 27k untranslated sentences. We compare eight LLMs with seven prompting strategies, and four model types trained on gold data, on our own back-translations, and on translations by the best LLM. Our own back-translation gives most of the gain from authentic text; LLM translations into Lombard add the rest. Two students, ByT5 (60.2 chrF++) and a 23M-parameter character model (58.4), outperform the LLM setup that created their data (57.3), and the character model outperforms a fine-tuned NLLB 27 times its size; the best LLM setup, with examples from the benchmark, reaches 65.0. Two native speakers rank the systems as chrF++ does and cannot distinguish ByT5 from the LLM given benchmark examples. Finally, for the three features we examine, the forms the systems write follow the description given to the LLM, and the students keep them. We release the relevant code, models, and data.",
       "authors": [
         "Edoardo Signoroni",
