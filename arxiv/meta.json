@@ -1,14 +1,10 @@
 {
-  "status": "partial",
-  "generated_at_utc": "2026-12-23 07:16",
-  "generated_at_local": "2026-12-23 15:16",
-  "paper_count": 30,
-  "featured_count": 21,
-  "errors": [
-    "cs.AI: HTTP Error 429: Unknown Error",
-    "cs.LG: HTTP Error 429: Too Many Requests",
-    "cs.RO: HTTP Error 429: Unknown Error"
-  ],
+  "status": "fresh",
+  "generated_at_utc": "2026-12-23 14:55",
+  "generated_at_local": "2026-12-23 22:55",
+  "paper_count": 88,
+  "featured_count": 53,
+  "errors": [],
   "sources": [
     {
       "category": "cs.CL",
@@ -20,19 +16,19 @@
       "category": "cs.AI",
       "title": "Artificial Intelligence",
       "max_results": 30,
-      "visible_papers": 0
+      "visible_papers": 30
     },
     {
       "category": "cs.LG",
       "title": "Machine Learning",
       "max_results": 30,
-      "visible_papers": 0
+      "visible_papers": 30
     },
     {
       "category": "cs.RO",
       "title": "Robotics",
       "max_results": 20,
-      "visible_papers": 0
+      "visible_papers": 20
     }
   ]
 }
